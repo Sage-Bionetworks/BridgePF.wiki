@@ -42,19 +42,6 @@ Typing `play` on the command line should now get you a response from play, and t
 
 At this point, from the `src` directory, you should be able to run `./redis-server` to start Redis locally for development. Other dependencies, such as Stormpath and DynamoDB, are used remotely in development.
 
-#### Install PhantomJS
-
-*You may not need to do this. Try running npm install below, first, and see if it all works.*
-
-Again, installing PhantomJS on a Mac is simpler, you can use the *.pkg that is provided. However, you will still need to add the `PHANTOMJS_BINARY_PATH` environment variable to your environment.
-
-    wget https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.7-linux-x86_64.tar.bz2
-    tar xvf phantomjs-1.9.7-linux-x86_64.tar.bz2
-    vim ~/.bash_profile
-    export PHANTOMJS_BINARY_PATH="/path/to/bin/phantomjs"
-    :wq
-    source ~/.bash_profile"
-
 #### Install git and clone BridgePF Repository
 
     sudo apt-get install git
