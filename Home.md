@@ -1,1 +1,1 @@
-[Developer Bootstrap (setting up a development environment for Bridge)]
+[Developer Bootstrap](bootstrap) (setting up a development environment for Bridge)
