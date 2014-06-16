@@ -55,11 +55,11 @@ Again, installing PhantomJS on a Mac is simpler, you can use the *.pkg that is p
 
     sudo apt-get install git
 
-Now follow these steps
+Go to https://github.com/Sage-Bionetworks/BridgePF and log in using your Github user account.
 
-* Go to https://github.com/Sage-Bionetworks/BridgePF and log in using your Github user account.
-* Fork the project.
-* Navigate to the directory you want to serve as the parent folder for your project, and then execute:
+Fork the project.
+
+Navigate to the directory you want to serve as the parent folder for your project, and then execute:
 
     git clone https://github.com/<accountName>/BridgePF
     cd BridgePF
