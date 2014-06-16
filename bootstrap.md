@@ -6,6 +6,8 @@ This bootstrap was tested on a new Ubuntu 12.10 machine. On a Mac, use the packa
 
     sudo apt-get install openjdk-7-jdk
 
+On a Mac, if you use Oracle Java, you need to install [Java Cryptography Extension (JCE) Unlimited Strength Jurisdiction Policy Files](http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html).
+
 #### Install node and npm
 
     sudo apt-get install nodejs
