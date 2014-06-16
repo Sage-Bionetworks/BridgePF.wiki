@@ -42,6 +42,8 @@ At this point, from the `src` directory, you should be able to run `./redis-serv
 
 #### Install PhantomJS
 
+*You may not need to do this. Try running npm install below, first, and see if it all works.*
+
 Again, installing PhantomJS on a Mac is simpler, you can use the *.pkg that is provided. However, you will still need to add the `PHANTOMJS_BINARY_PATH` environment variable to your environment.
 
     wget https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.7-linux-x86_64.tar.bz2
