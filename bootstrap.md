@@ -40,7 +40,7 @@ Typing `play` on the command line should now get you a response from play, and t
     cd src
     chmod a+x redis-server
 
-At this point, from the `src` directory, you should be able to run `./redis-server` to start Redis locally for development. Other dependencies, such as Stormpath and DynamoDB, are used remotely in development.
+At this point, from the `src` directory, **you should be able to run `./redis-server` to start Redis locally for development.** Other dependencies, such as Stormpath and DynamoDB, are used remotely in development.
 
 #### Install git and clone BridgePF Repository
 
