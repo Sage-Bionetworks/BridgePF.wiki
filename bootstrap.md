@@ -8,7 +8,7 @@ This bootstrap was tested on a new Ubuntu 12.10 machine. On a Mac, use the packa
 
 On a Mac, if you use Oracle Java, you need to install [Java Cryptography Extension (JCE) Unlimited Strength Jurisdiction Policy Files](http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html).
 
-##3 Install Ruby and SASS
+#### Install Ruby and SASS
 
     sudo apt-get install ruby
     gem install sass
