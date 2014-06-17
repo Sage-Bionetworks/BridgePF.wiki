@@ -57,11 +57,24 @@ Navigate to the directory you want to serve as the parent folder for your projec
     git remote add upstream https://github.com/Sage-Bionetworks/BridgePF
     git fetch upstream develop
     git merge upstream/develop
-    npm install
+
+Now you can build the web assets for the project. There are two web applications in the public folder of the server-side Play application (or more). (You may need to sudo the npm package manager).
+
     cd public
+    npm install
+    cd app
+    npm install
     bower install
+    cd ../neuro
+    npm install
+    bower install
+    cd ../../
     grunt
     cd ../
+
+If Bower does not work, there may be permissions issues. Try running this again from the public/ folder:
+
+    sudo npm install -g bower
 
 #### Get a conf file
 
