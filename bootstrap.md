@@ -8,6 +8,12 @@ This bootstrap was tested on a new Ubuntu 14.04 machine. It's the bare minimum t
 
 On a Mac, if you use Oracle Java, you need to install [Java Cryptography Extension (JCE) Unlimited Strength Jurisdiction Policy Files](http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html).
 
+It may not be obvious where these JAR files need to be copied. You can start by searching for the existing files at root on your machine:
+
+    find . -name local_policy.jar
+
+You're replacing `local_policy.jar` and `US_export_policy.jar` in these folders.
+
 #### Install Ruby and SASS
 
     sudo apt-get install ruby
