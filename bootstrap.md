@@ -1,6 +1,6 @@
 ### Getting a dev environment set up
 
-This bootstrap was tested on a new Ubuntu 12.10 machine. On a Mac, use the package manager of your choice (e.g. brew). All of this is in the terminal, assuming you start in your home directory.
+This bootstrap was tested on a new Ubuntu 14.04 machine. On a Mac, use the package manager of your choice (e.g. brew). All of this is in the terminal, assuming you start in your home directory.
 
 #### Install Java
 
