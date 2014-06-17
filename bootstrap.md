@@ -89,7 +89,7 @@ If Bower does not work, there may be permissions issues. Try running this again 
 
 #### Get a conf file
 
-Finally, before Bridge will run, you will need a local ~/.sbt/bridge.conf file with the passwords to the services the application uses (AWS, Stormpath, etc.). This is not in version control. If you work for Sage, contact a team member to get the contents of this file. If you are developing externally, you will need to create accounts and API keys with these external services in order for Bridge to work. See the `conf/bridge.conf` file for all the properties that are going to need to be created and set.
+Finally, before Bridge will run, you will need a local `~/.sbt/bridge.conf` file with the passwords to the services the application uses (AWS, Stormpath, etc.). This is not in version control. If you work for Sage, contact a team member to get the contents of this file. If you are developing externally, you will need to create accounts and API keys with these external services in order for Bridge to work. See the `conf/bridge.conf` file for all the properties that are going to need to be created and set.
 
 Now you should be able to run Play commands against the project, starting with `play test`. If that doesn't work, something else has to be installed or configured.
 
