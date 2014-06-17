@@ -1,6 +1,6 @@
 ### Getting a dev environment set up
 
-This bootstrap was tested on a new Ubuntu 14.04 machine. On a Mac, use the package manager of your choice (e.g. brew). All of this is in the terminal, assuming you start in your home directory.
+This bootstrap was tested on a new Ubuntu 14.04 machine. It's the bare minimum to get an environment running (e.g. I would install Ruby using rbenv, and fix node so it does not require sudo to run). On a Mac, use the package manager of your choice (e.g. brew). All of this is in the terminal, assuming you start in your home directory.
 
 #### Install Java
 
@@ -11,7 +11,7 @@ On a Mac, if you use Oracle Java, you need to install [Java Cryptography Extensi
 #### Install Ruby and SASS
 
     sudo apt-get install ruby
-    gem install sass
+    sudo gem install sass
 
 #### Install node and npm
 
