@@ -21,10 +21,19 @@ You're replacing `local_policy.jar` and `US_export_policy.jar` in these folders.
 
 #### Install node and npm
 
-    sudo apt-get install nodejs
+    sudo apt-get install nodejs-legacy
     sudo apt-get install npm
 
 This is easier on a Mac, just download the correct *.pkg file and install it.
+
+#### Install and configure PhantomJS
+
+    wget https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.7-linux-x86_64.tar.bz2
+    tar xvf phantomjs-1.9.7-linux-x86_64.tar.bz2
+
+Then add it to your path (and source your `.bashrc` or `.bash_profile` file to pick it up):
+
+    export PATH=$PATH:~/path/to/phantomjs-1.9.7-linux-x86_64/bin
 
 #### Install and configure the Play Framework
 
