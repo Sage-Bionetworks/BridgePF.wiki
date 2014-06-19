@@ -76,7 +76,7 @@ Now you can build the web assets for the project. There are two web applications
     cd app
     npm install
     bower install
-    cd ../neuro
+    cd ../neurod
     npm install
     bower install
     cd ../../
@@ -86,6 +86,10 @@ Now you can build the web assets for the project. There are two web applications
 If Bower does not work, there may be permissions issues. Try running this again from the public/ folder:
 
     sudo npm install -g bower
+
+If Grunt does not work, you may not have the cli installed. Try running this from the public/ folder:
+
+    sudo npm install -g grunt-cli
 
 #### Get a conf file
 
