@@ -30,8 +30,8 @@ This is easier on a Mac, just download the correct *.pkg file and install it.
 
 The Play Framework is a Scala and Java-based web application framework. We use the Java version of the framework. Create a directory somewhere in your home directory for all these dependencies.
 
-    wget http://downloads.typesafe.com/play/2.2.2/play-2.2.2.zip
-    unzip play-2.2.2.zip
+    wget http://downloads.typesafe.com/play/2.2.3/play-2.2.3.zip
+    unzip play-2.2.3.zip
 
 Now add the Play Framework folder to your path
 
