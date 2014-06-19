@@ -40,7 +40,7 @@ Now add the Play Framework folder to your path
     :wq
     source ~/.bash_profile
 
-Typing `play` on the command line should now get you a response from play, and the error "This is not a Play application!"
+Typing `play` on the command line should now get you a response from play, and the error "This is not a Play application!" Note: `source ~/.bash_profile` is only active in your current terminal session. You will need to run it again if you try this again after having closed your terminal.
 
 #### Install Redis
 
