@@ -31,9 +31,10 @@ This is easier on a Mac, just download the correct *.pkg file and install it.
     wget https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.7-linux-x86_64.tar.bz2
     tar xvf phantomjs-1.9.7-linux-x86_64.tar.bz2
 
-Then add it to your path (and source your `.bashrc` or `.bash_profile` file to pick it up):
+Then add it to your path:
 
     export PATH=$PATH:~/path/to/phantomjs-1.9.7-linux-x86_64/bin
+    source ~/.bash_profile
 
 #### Install and configure the Play Framework
 
