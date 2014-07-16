@@ -10,7 +10,7 @@ The `develop` stack should be in sync with the `develop` branch. Make sure the c
 
 Now a release candidate has been tagged. It's could be released at a later time.
 
-### Tag-based release
+### Tag-Based Release
 
 A decision should have been made about which recent release tag to release.
 
