@@ -1,6 +1,6 @@
 ### Create a Release Tag
 
-The `develop` stack should be in sync with the `develop` branch. Make sure the current `develop` stack is validated. Once the `develop` stack is validated, create a tag to mark a release candidate.
+The `develop` stack should be in sync with the `develop` branch. Make sure the current `develop` stack is validated. Once the `develop` stack is validated, create a tag to mark a release candidate:
 
 1. Go to a local repository dedicated to releases.
 2. Make sure the local branch checked out is `develop`.
@@ -11,3 +11,8 @@ The `develop` stack should be in sync with the `develop` branch. Make sure the c
 Now a release candidate has been tagged. It's could be released at a later time.
 
 ### Tag-based release
+
+1. Go to the same local repository dedicated to releases.
+2. Make sure the local branch checked out is **`prod`**.
+git fetch upstream tag release-20140715
+git merge --ff-only release-20140715
