@@ -12,6 +12,8 @@ Now a release candidate has been tagged. It's could be released at a later time.
 
 ### Tag-based release
 
+A decision should have been made about which recent release tag to release.
+
 1. Go to the same local repository dedicated to releases.
 2. Make sure the local branch checked out is `prod`, not `develop`.
 3. Fetch a specific release tag, for example, `git fetch upstream tag release-20140715`.
