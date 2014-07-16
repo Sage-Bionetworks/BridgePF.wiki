@@ -12,7 +12,7 @@ Now that a release candidate has been tagged, it could be released at a later ti
 
 ### Tag-Based Release
 
-A decision should have been made about which recent release tag to release.
+A decision should have been made about which release tag to release.
 
 1. Go to the same local repository dedicated to releases.
 2. Make sure the local branch checked out is `prod`, not `develop`.
@@ -21,3 +21,7 @@ A decision should have been made about which recent release tag to release.
 5. Push the tag `git push upstream prod --tags`.
 
 The last command should trigger a Travis build and a subsequent deploy to the `prod` stack.
+
+### Backfill
+
+(To be written)
