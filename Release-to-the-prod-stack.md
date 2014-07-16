@@ -5,7 +5,7 @@ The `develop` stack should be in sync with the `develop` branch. Make sure the c
 1. Go to a local repository dedicated to releases.
 2. Make sure the local branch checked out is `develop`.
 3. Sync with the remote `git pull upstream`. Note `upstream` here is the team repository.
-4. Tag the `develop` branch, `git tag <your-release-tag>`, or, if not released right away, should use annotated tag, `git tag -a release-20140715 -m "Fully tested; no issues."`.
+4. Tag the `develop` branch, `git tag <your-release-tag>`, or, if not released right away, should use annotated tag, for example, `git tag -a release-20140715 -m "Fully tested; no issues."`.
 5. Push the tag `git push upstream <your-release-tag>`. Note push directly to upstream.
 
 Now a release candidate has been tagged. It's could be released at a later time.
