@@ -13,6 +13,9 @@ Now a release candidate has been tagged. It's could be released at a later time.
 ### Tag-based release
 
 1. Go to the same local repository dedicated to releases.
-2. Make sure the local branch checked out is **`prod`**.
-git fetch upstream tag release-20140715
-git merge --ff-only release-20140715
+2. Make sure the local branch checked out is `prod`, not `develop`.
+3. Fetch a specific release tag, for example, `git fetch upstream tag release-20140715`.
+4. Merge up to the release tag, for example, `git merge --ff-only release-20140715`.
+5. Push the tag `git push upstream prod --tags`.
+
+The last command should trigger a Travis build and a subsequent deploy to the `prod` stack.
