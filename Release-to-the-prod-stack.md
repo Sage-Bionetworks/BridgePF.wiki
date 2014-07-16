@@ -22,6 +22,6 @@ A decision should have been made about which release tag to release.
 
 The last command should trigger a Travis build and a subsequent deploy to the `prod` stack.
 
-### Backfill
+### Rollback
 
 (To be written)
