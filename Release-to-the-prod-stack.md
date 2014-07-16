@@ -8,7 +8,7 @@ The `develop` stack should be in sync with the `develop` branch. Make sure the c
 4. Tag the `develop` branch, `git tag <your-release-tag>`, or, if not released right away, should use annotated tag, for example, `git tag -a release-20140715 -m "Fully tested; no issues."`.
 5. Push the tag `git push upstream <your-release-tag>`. Note push directly to upstream.
 
-Now a release candidate has been tagged. It's could be released at a later time.
+Now that a release candidate has been tagged, it could be released at a later time.
 
 ### Tag-Based Release
 
