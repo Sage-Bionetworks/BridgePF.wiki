@@ -89,6 +89,9 @@ Now you can build the web assets for the project. There are two web applications
     cd ../neurod
     npm install
     bower install
+    cd ../consent
+    npm install
+    bower install
     cd ../
     grunt
     cd ../
