@@ -2,7 +2,7 @@
 
 The `develop` stack should be in sync with the `develop` branch. Make sure the current `develop` stack is validated. Once the `develop` stack is validated, create a tag to mark a release candidate:
 
-1. Go to a local repository dedicated to releases.
+1. Go to a local repository dedicated to releases. This should be a separate repository that does not have ongoing work. It should lag behind `upstream` and should be up-to-date only with the previous release.
 2. Make sure the local branch checked out is `develop`.
 3. Sync with the remote `git pull upstream`. Note `upstream` here is the team repository.
 4. Tag the `develop` branch, `git tag <your-release-tag>`.
