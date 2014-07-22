@@ -25,3 +25,9 @@ The last command should trigger a Travis build and a subsequent deploy to the `p
 ### Rollback
 
 (To be written)
+
+1. `git tag` lists the tags. Choose the tag to roll back to. If roll back to a untagged commit (not recommended):
+    1. `git log` lists the commits
+    2. `git reset <commmit>` resets to the commit
+    3. `git tag <tag>` tags the commit to roll back to
+2. 
