@@ -31,4 +31,5 @@ The last command should trigger a Travis build and a subsequent deploy to the `p
     2. `git tag <tag> <commit>` tags the commit to roll back to
     3. `git push upstream <tag>`
 2. `git show <tag>` shows information about the tag including the commit
-3. `git reset <commmit>` resets to the commit
+3. `git reset <tag>` resets to tagged the commit
+4. `git push -f upstream prod`
