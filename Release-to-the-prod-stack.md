@@ -14,7 +14,7 @@ Now that a release candidate has been tagged, it could be released at a later ti
 
 ### Release a Tag on the `prod` Branch
 
-A decision should have been made about which release tag to release.
+A decision should have been made about which release tag to release. Now merge the release tag to the `prod` branch:
 
 1. Go to the same local repository dedicated to releases.
 2. Make sure the local branch checked out is `prod`, not `develop`.
