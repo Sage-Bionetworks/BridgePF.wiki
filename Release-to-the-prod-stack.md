@@ -12,7 +12,7 @@ The `develop` stack should be kept in sync with the `develop` branch. Make sure 
 
 Now that a release candidate has been tagged, it could be released at a later time.
 
-### Tag-Based Release
+### Release a Tag on the `prod` Branch
 
 A decision should have been made about which release tag to release.
 
