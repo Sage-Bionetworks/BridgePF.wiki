@@ -1,14 +1,14 @@
 ### Create a Release Tag
 
-The `develop` stack should be in sync with the `develop` branch. Make sure the current `develop` stack is validated. Once the `develop` stack is validated, create a tag to mark a release candidate:
+The `develop` stack should be kept in sync with the `develop` branch. Make sure the current `develop` stack is validated. Once the `develop` stack is validated, tag the current commit on the `develop` branch as a release candidate:
 
-1. Go to a local repository dedicated to releases. This should be a separate repository that does not have ongoing work. It should lag behind `upstream` and should be up-to-date only with the previous release.
+1. Go to a local repository dedicated to releases. This repository should be a separate repository that does not have ongoing work. It should lag behind `upstream` and should be up-to-date only with the previous release.
 2. Make sure the local branch checked out is `develop`.
 3. Sync with the remote `git pull upstream`. Note `upstream` here is the team repository.
-4. Tag the `develop` branch, `git tag <your-release-tag>`.
+4. Tag the commit, `git tag <your-release-tag> <commit>`.
     * If not released right away, should use annotated tag, for example, `git tag -a release-20140715 -m "Fully tested; no issues."`.
-    * If not tagging the HEAD, can `git log` to lists the commits and `git tag <tag> <commit>` to tag a previous commit.
-5. Push the tag `git push upstream <your-release-tag>`. Note push directly to upstream.
+    * To be safe, run `git log` to lists the commits and `git tag <your-release-tag> <commit>` to tag only the commit that's validated on the `develop` stack.
+5. Push the tag `git push upstream <your-release-tag>`. Note no code changes, we can push directly to upstream.
 
 Now that a release candidate has been tagged, it could be released at a later time.
 
@@ -20,7 +20,7 @@ A decision should have been made about which release tag to release.
 2. Make sure the local branch checked out is `prod`, not `develop`.
 3. Fetch a specific release tag, for example, `git fetch upstream tag release-20140715`.
 4. Merge up to the release tag, for example, `git merge --ff-only release-20140715`.
-5. Push the tag `git push upstream prod --tags`.
+5. Push the tag to prod `git push upstream prod --tags`.
 
 The last command should trigger a Travis build and a subsequent deploy to the `prod` stack.
 
