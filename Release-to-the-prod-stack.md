@@ -27,10 +27,14 @@ The last command should trigger a Travis build and a subsequent deploy to the `p
 
 ### Rollback
 
-1. `git tag` lists the tags. Choose the tag to roll back to. If roll back to a untagged commit (not recommended), tag it first:
+1. On the `prod` branch, `git tag` lists the tags. Choose the tag to roll back to. If roll back to a untagged commit (**not recommended**), tag it first:
     1. `git log` lists the commits
     2. `git tag <tag> <commit>` tags the commit to roll back to
     3. `git push upstream <tag>`
-2. `git show <tag>` shows information about the tag including the commit
-3. `git reset <tag>` resets to tagged the commit
-4. `git push -f upstream prod`
+2. Fork a temporary rollback branch at the rollback point, `git checkout -b <rollback-branch-name> <rollback-to-tag>, for example, `git checkout -b rollback-20140718 release-20140718`.
+3. Edit the `.travis.yml` file to point the new rollback branch to the prod stack:
+    ```
+    app:
+      develop: bridge-develop
+      **rollback-branch: bridge-prod**
+    ```
