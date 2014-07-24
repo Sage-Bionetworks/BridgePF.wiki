@@ -38,5 +38,9 @@ The last command should trigger a Travis build and a subsequent deploy to the `p
     ...
     app:
       develop: bridge-develop
-      rollback-branch: bridge-prod # <= your change
+      rollback-branch: bridge-prod
     ```
+4. Push the branch to upstream
+
+### Patch
+
