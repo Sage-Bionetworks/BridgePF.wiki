@@ -33,6 +33,7 @@ The last command should trigger a Travis build and a subsequent deploy to the `p
     3. `git push upstream <tag>`
 2. Fork a temporary rollback branch at the rollback point, `git checkout -b <rollback-branch-name> <rollback-to-tag>, for example, `git checkout -b rollback-20140718 release-20140718`.
 3. Edit the `.travis.yml` file to point the new rollback branch to the prod stack:
+
     ```
     app:
       develop: bridge-develop
