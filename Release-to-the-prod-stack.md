@@ -12,7 +12,7 @@ The `develop` stack should be kept in sync with the `develop` branch. Make sure 
 
 Now that a release candidate has been tagged, it could be released at a later time.
 
-### Release by Merging a Release Tag
+### Release Forward by Merging a Release Tag
 
 A decision should have been made about which release tag to release. Now merge the release tag to the `prod` branch:
 
