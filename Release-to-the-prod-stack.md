@@ -35,7 +35,8 @@ The last command should trigger a Travis build and a subsequent deploy to the `p
 3. Edit the `.travis.yml` file to point the new rollback branch to the prod stack:
 
     ```
+    ...
     app:
       develop: bridge-develop
-      **rollback-branch: bridge-prod**
+      rollback-branch: bridge-prod // <= your change
     ```
