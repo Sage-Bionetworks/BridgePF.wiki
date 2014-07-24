@@ -25,7 +25,7 @@ A decision should have been made about which release tag to release. Now merge t
 
 The last command should trigger a Travis build and a subsequent deploy to the `prod` stack.
 
-### Rollback
+### Rollback by Cutting a Temporary Branch
 
 1. On the `prod` branch, `git tag` lists the tags. Choose the tag to roll back to. If roll back to a untagged commit (**not recommended**), tag it first:
     1. `git log` lists the commits
