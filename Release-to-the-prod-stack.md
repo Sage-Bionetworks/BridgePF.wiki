@@ -43,7 +43,7 @@ The last command should trigger a Travis build and a subsequent deploy to the `p
 
 4. Push the branch to upstream `git push upstream <rollback-branch>`.
 5. When the rollback branch is not deployed any more, it can be safely removed `git push upstream :<rollback-branch>`. We keep only two branches longterm wise: `develop` and `prod`.
-6. Alternatively, rollback can be done by resetting the prod branch to a previous release. But I'd like to keep the `prod` branch always moving forward.
+6. Alternatively, rollback may be done by resetting the prod branch to a previous release and do a forced push to upstream. But I'd like to keep the `prod` branch always moving forward.
 
 ### Patch
 
