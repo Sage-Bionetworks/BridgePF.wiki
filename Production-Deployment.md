@@ -27,7 +27,7 @@ The last command should trigger a Travis build and a subsequent deploy to the `p
 
 ### Rollback
 
-Look at the Travis build history. Find the previous successful build on the `prod` branch. Restart the Travis build should rebuild and redeploy the previous release. We are done. The steps below can be skipped.
+Look at the Travis build history. Find the previous successful build on the `prod` branch. Restart the Travis build should rebuild and redeploy the previous release and we are done. The steps below can be skipped.
 
 If roll back to a unreleased commit (**not recommended**):
 
