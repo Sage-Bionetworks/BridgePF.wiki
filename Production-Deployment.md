@@ -4,8 +4,8 @@ The `develop` stack should be kept in sync with the `develop` branch. Make sure 
 
 1. Go to a local repository dedicated to releases. This repository should be a separate repository that does not have ongoing work. It should lag behind `upstream` and should be up-to-date only with the previous release.
 2. Make sure the local branch checked out is `develop`.
-3. Sync with the remote `git pull upstream develop`. Note `upstream` here is the team repository.
-4. Tag the commit, `git tag <your-release-tag> <commit>`.
+3. Sync with the remote `git pull upstream develop`. (Note `upstream` here is the team repository.)
+4. Tag the commit, `git tag <your-release-tag> [commit]`.
     * If not released right away, should use annotated tag, for example, `git tag -a release-20140715 -m "Fully tested; no issues."`.
     * To be safe, run `git log` to lists the commits and `git tag <your-release-tag> <commit>` to tag only the commit that's validated on the `develop` stack.
 5. Push the tag `git push upstream <your-release-tag>`. Note no code changes, we can push directly to upstream.
