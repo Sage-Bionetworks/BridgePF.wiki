@@ -53,4 +53,4 @@ If roll back to a unreleased commit (**not recommended**):
 
 1. Do the patch work on the branch that is currently deployed to the `prod` stack. This usually is the `prod` branch but could also be a rollback branch.
 2. Merge back to the `develop` branch and do a push to test the patch on the `develop` stack.
-3. Push the change the deployed branch to deploy the patch.
+3. Push the change to the deployed branch to deploy the patch.
