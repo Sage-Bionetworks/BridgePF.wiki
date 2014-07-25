@@ -27,13 +27,16 @@ The last command should trigger a Travis build and a subsequent deploy to the `p
 
 ### Rollback
 
-1. Look at the Travis build history. Find the previous successful build on the `prod` branch. Restart the Travis build should rebuild and redeploy the previous release. We are done. The steps below can be skipped.
-2. If roll back to a unreleased commit (**not recommended**), tag it first:
+Look at the Travis build history. Find the previous successful build on the `prod` branch. Restart the Travis build should rebuild and redeploy the previous release. We are done. The steps below can be skipped.
+
+If roll back to a unreleased commit (**not recommended**):
+
+1. Tag it first:
     1. `git log` lists the commits
     2. `git tag <tag> <commit>` tags the commit to roll back to
     3. `git push upstream <tag>`
-3. Fork a temporary rollback branch at the rollback point, `git checkout -b <rollback-branch-name> <previous-release-tag>`, for example, `git checkout -b rollback-20140718 release-20140718`.
-4. Edit the `.travis.yml` file to point the new rollback branch to the prod stack:
+2. Fork a temporary rollback branch at the rollback point, `git checkout -b <rollback-branch-name> <previous-release-tag>`, for example, `git checkout -b rollback-20140718 release-20140718`.
+3. Edit the `.travis.yml` file to point the new rollback branch to the prod stack:
 
     ```
     ...
@@ -42,9 +45,9 @@ The last command should trigger a Travis build and a subsequent deploy to the `p
       rollback-branch: bridge-prod
     ```
 
-5. Push the branch to upstream `git push upstream <rollback-branch>`.
-6. When the rollback branch is not deployed any more, it can be safely removed `git push upstream :<rollback-branch>`. We keep only two branches longterm wise: `develop` and `prod`.
-7. Alternatively, rollback may be done by resetting the prod branch to a previous release and do a forced push to upstream. But we'd like to keep the `prod` branch always moving forward.
+4. Push the branch to upstream `git push upstream <rollback-branch>`.
+5. When the rollback branch is not deployed any more, it can be safely removed `git push upstream :<rollback-branch>`. We keep only two branches longterm wise: `develop` and `prod`.
+6. Alternatively, rollback may be done by resetting the prod branch to a previous release and do a forced push to upstream. But we'd like to keep the `prod` branch always moving forward.
 
 ### Patch
 
