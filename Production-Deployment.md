@@ -2,7 +2,7 @@
 
 The `develop` stack should be kept in sync with the `develop` branch. Make sure the current `develop` stack is validated. Once the `develop` stack is validated, tag the current commit on the `develop` branch as a release candidate:
 
-1. Go to a local repository dedicated to releases. This repository should be a separate repository locally that does not have ongoing work. It should lag behind `upstream` and should be up-to-date only with the previous release. As the release process does not need the developer fork, the local repository can be cloned directly from the Sage-Bionetworks remote repository `git clone https://github.com/Sage-Bionetworks/BridgePF.git release'.
+1. Go to a local repository dedicated to releases. This repository should be a separate repository locally that does not have ongoing work. It should lag behind `upstream` and should be up-to-date only with the previous release. As the release process does not need the developer fork, the local repository can be cloned directly from the Sage-Bionetworks remote repository `git clone https://github.com/Sage-Bionetworks/BridgePF.git release`.
 2. Make sure the local branch checked out is `develop`.
 3. Sync with the remote `git pull upstream develop`. (Note `upstream` here is the team repository.)
 4. Tag the commit, `git tag <your-release-tag> [commit]`.
