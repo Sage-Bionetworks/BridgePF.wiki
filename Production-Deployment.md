@@ -27,7 +27,9 @@ The last command should trigger a Travis build and a subsequent deploy to the `p
 
 ### Rollback
 
-Look at the Travis build history. Find the previous successful build on the `prod` branch. Restart the Travis build should rebuild and redeploy the previous release and we are done. The steps below can be skipped.
+There are a couple of ways to roll back. The easiest is via Heroku. Go to Heroku website, on the Heroku dashboard for the app, click the Activity tab to see the list of activities. Each deployment activity has a commit id and a button called "Roll back". Click the commit id, it will compare the deployed commit with the previously deployed commit. Click the rollback button, it will roll back to the associated deployment.
+
+Alternatively, use the Travis build history to roll back. Find the previous successful build on the `prod` branch. Restart the Travis build should rebuild and redeploy the previous release and we are done.
 
 If roll back to a unreleased commit (**not recommended**), do the following:
 
