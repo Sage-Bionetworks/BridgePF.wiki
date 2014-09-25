@@ -18,10 +18,10 @@ A decision should have been made about which release tag to release. Now merge t
 
 1. Go to the same local repository dedicated to releases.
 2. Make sure the local branch checked out is `prod`, not `develop`.
-3. Sync with upstream prod `git pull upstream prod`.
-4. Fetch a specific release tag, for example, `git fetch upstream tag release-20140715`.
+3. Sync with origin prod `git pull origin prod`.
+4. Fetch a specific release tag, for example, `git fetch origin tag release-20140715`.
 5. Merge up to the release tag, for example, `git merge --ff-only release-20140715`.
-6. Push the tag to prod `git push upstream prod --tags`.
+6. Push the tag to prod `git push origin prod --tags`.
 
 The last command should trigger a Travis build and a subsequent deploy to the `prod` stack.
 
