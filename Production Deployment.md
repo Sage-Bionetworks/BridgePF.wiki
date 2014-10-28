@@ -10,7 +10,7 @@ The `develop` stack should be kept in sync with the `develop` branch. Make sure 
     * To be safe, run `git log` to lists the commits and `git tag <your-release-tag> <commit>` to tag only the commit that's validated on the `develop` stack.
 5. Push the tag `git push origin <your-release-tag>`. Note as there is no code changes, we push directly to `origin`, which for the release is the Sage Bionetworks remote repository.
 
-Now that a release candidate has been tagged, it could be released at a later time.
+Now that a release candidate has been tagged, it is ready to be pushed to the next stage.
 
 ### Release Forward by Merging a Release Tag
 
