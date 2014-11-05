@@ -5,6 +5,7 @@ The following software requires admin priveleges to install. You'll need to cont
 '''JDK 7''' (http://www.oracle.com/technetwork/java/javase/downloads/index.html) - This is pretty much required for all Java development.
 
 '''Oracle VirtualBox''' (https://www.virtualbox.org/) - This is a VM where we will run Bridge. This allows us to develop on any machine, but build and run ona consistent development environment.
+* To get Vagrant working with VirtualBox, add the path to VBoxManage.exe to your PATH environment variable. This should be in the root of your VirtualBox installation. (You don't need admin priveleges to update env vars.)
 
 '''Vagrant''' (https://www.vagrantup.com/) - Vagrant sets up the development environment on VirtualBox.
 
