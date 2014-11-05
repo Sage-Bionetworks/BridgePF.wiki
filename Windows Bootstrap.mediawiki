@@ -21,7 +21,7 @@ The following software requires admin priveleges to install. You'll need to cont
 
 ==Initial Setup==
 
-In your home directory (on Windows, this is usually c:\Users\''[username]'', or check %userprofile% to be sure), add a .sbt/bridge.conf file. For more information on the bridge.conf file, see [[bootstrap#get-a-conf-file]].
+In your home directory (check %homedrive% and %homepath% to find your Windows home directory), add a .sbt/bridge.conf file. For more information on the bridge.conf file, see [[bootstrap#get-a-conf-file]].
 
 Go to the root of your BridgePF clone on your dev machine and run "vagrant up". (You don't need to run "vagrant init", because the BridgePF directory already has a Vagrantfile.)
 
