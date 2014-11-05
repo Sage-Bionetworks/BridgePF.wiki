@@ -4,7 +4,9 @@ The following software requires admin priveleges to install. You'll need to cont
 
 '''JDK 7''' (http://www.oracle.com/technetwork/java/javase/downloads/index.html) - This is pretty much required for all Java development. (TODO: Can we upgrade to JDK 8 yet?)
 
-'''Vagrant''' (https://www.vagrantup.com/) - Vagrant is a lightweight virtual machine. It allows cross-platform development by creating a consistent Unix-like development environment. Vagrant runs on Windows, Max, and Unix.
+'''Oracle VirtualBox''' (https://www.virtualbox.org/) - This is a VM where we will run Bridge. This allows us to develop on any machine, but build and run ona consistent development environment.
+
+'''Vagrant''' (https://www.vagrantup.com/) - Vagrant sets up the development environment on VirtualBox.
 
 
 ==Software You Can Install On Your Own==
