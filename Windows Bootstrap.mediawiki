@@ -21,9 +21,6 @@ The following software requires admin priveleges to install. You'll need to cont
 
 ==Initial Setup==
 
-Go to the root of your BridgePF clone on your dev machine and run
-<pre>
-vagrant up
-</pre>
+Go to the root of your BridgePF clone on your dev machine and run "vagrant up". (You don't need to run "vagrant init", because the BridgePF directory already has a Vagrantfile.)
 
 If everything is set up correctly, Vagrant should download and create a virtual box, run the bootstrap script, and set up your dev environment.
