@@ -2,7 +2,7 @@
 
 The following software requires admin priveleges to install. You'll need to contact your administrator to install these software packages on your dev environment:
 
-'''JDK 7''' (http://www.oracle.com/technetwork/java/javase/downloads/index.html) - This is pretty much required for all Java development. (TODO: Can we upgrade to JDK 8 yet?)
+'''JDK 7''' (http://www.oracle.com/technetwork/java/javase/downloads/index.html) - This is pretty much required for all Java development.
 
 '''Oracle VirtualBox''' (https://www.virtualbox.org/) - This is a VM where we will run Bridge. This allows us to develop on any machine, but build and run ona consistent development environment.
 
