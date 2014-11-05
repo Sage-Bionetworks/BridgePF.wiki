@@ -1,0 +1,16 @@
+==Software That Needs Admin Priveleges==
+
+The following software requires admin priveleges to install. You'll need to contact your administrator to install these software packages on your dev environment:
+
+'''JDK 7''' (http://www.oracle.com/technetwork/java/javase/downloads/index.html) - This is pretty much required for all Java development. (TODO: Can we upgrade to JDK 8 yet?)
+
+'''Vagrant''' (https://www.vagrantup.com/) - Vagrant is a lightweight virtual machine. It allows cross-platform development by creating a consistent Unix-like development environment. Vagrant runs on Windows, Max, and Unix.
+
+
+==Software You Can Install On Your Own==
+
+'''Git''' (http://www.git-scm.com/) - You'll want these to get git command-line tools.
+
+'''IDE of your choice''' - I like IntelliJ (https://www.jetbrains.com/idea/). Another popular choice is Eclipse.
+
+'''Play 2.2''' (https://playframework.com/) - Bridge uses Play Framework 2.2. (TODO: Is this needed on the host machine? Will Vagrant install this for us on the VM?)
