@@ -1,3 +1,5 @@
+'''''This page is defunct. VirtualBox and Vagrant need to be run with admin priveleges on Windows, which is not currently available.'''''
+
 ==Software That Needs Admin Priveleges==
 
 The following software requires admin priveleges to install. You'll need to contact your administrator to install these software packages on your dev environment:
@@ -21,8 +23,6 @@ The following software requires admin priveleges to install. You'll need to cont
 
 '''Play 2.2''' (https://playframework.com/) - Bridge uses Play Framework 2.2. (TODO: Is this needed on the host machine? Will Vagrant install this for us on the VM?)
 
-'''Putty''' (http://www.putty.org/) - Graphical SSH client for Windows. Not strictly required, but it's very useful if vagrant ssh isn't working and you need an alternate way to connect to your VM.
-
 
 ==Initial Setup==
 
@@ -36,7 +36,3 @@ If everything is set up correctly, Vagrant should download and create a virtual 
 ==Troubleshooting==
 
 If you need to login directly into your VM, the user/pass is vagrant/vagrant.
-
-'''Setting up SSH in your VM''':
-* https://muffinresearch.co.uk/howto-ssh-into-virtualbox-3-linux-guests/
-* http://www.dev-metal.com/setup-virtual-machine-multiple-vagrant-puphpet/
