@@ -21,6 +21,8 @@ The following software requires admin priveleges to install. You'll need to cont
 
 '''Play 2.2''' (https://playframework.com/) - Bridge uses Play Framework 2.2. (TODO: Is this needed on the host machine? Will Vagrant install this for us on the VM?)
 
+'''Putty''' (http://www.putty.org/) - Graphical SSH client for Windows. Not strictly required, but it's very useful if vagrant ssh isn't working and you need an alternate way to connect to your VM.
+
 
 ==Initial Setup==
 
@@ -29,3 +31,12 @@ In your home directory (check %homedrive% and %homepath% to find your Windows ho
 Go to the root of your BridgePF clone on your dev machine and run "vagrant up". (You don't need to run "vagrant init", because the BridgePF directory already has a Vagrantfile.)
 
 If everything is set up correctly, Vagrant should download and create a virtual box, run the bootstrap script, and set up your dev environment.
+
+
+==Troubleshooting==
+
+If you need to login directly into your VM, the user/pass is vagrant/vagrant.
+
+'''Setting up SSH in your VM''':
+* https://muffinresearch.co.uk/howto-ssh-into-virtualbox-3-linux-guests/
+* http://www.dev-metal.com/setup-virtual-machine-multiple-vagrant-puphpet/
