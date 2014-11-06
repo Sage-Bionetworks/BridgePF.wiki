@@ -6,7 +6,7 @@ The following software requires admin priveleges to install. You'll need to cont
 
 '''Oracle VirtualBox''' (https://www.virtualbox.org/) - This is a VM where we will run Bridge. This allows us to develop on any machine, but build and run ona consistent development environment.
 * '''''Important:''''' Download version 4.2.18 (https://www.virtualbox.org/wiki/Download_Old_Builds_4_2) as newer versions have known compatibility issues.
-* In order to run 64-bit VMs, you may need to turn on hardware virtualization in your BIOS settings.
+* In order to run 64-bit VMs, you may need to turn on hardware virtualization in your BIOS settings. (You don't need admin priveleges to edit BIOS settings.)
 ** ''Do not'' turn on Trusted Execution, as this will interfere with hardware virtualization.
 * To get Vagrant working with VirtualBox, add the path to VBoxManage.exe to your PATH environment variable. This should be in the root of your VirtualBox installation. (You don't need admin priveleges to update env vars.)
 
