@@ -19,6 +19,14 @@ Checkout the BridgePR project from GitHub, either using "git clone" or by going 
 
 In your home directory, add a .sbt/bridge.conf file. For more information on the bridge.conf file, see [[bootstrap#get-a-conf-file]].
 
-Go to the root of your BridgePF clone on your dev machine and run "vagrant up". (You don't need to run "vagrant init", because the BridgePF directory already has a Vagrantfile.)
+Go to the root of your BridgePF clone on your dev machine and run
+<pre>vagrant up</pre>
+
+(You don't need to run "vagrant init", because the BridgePF directory already has a Vagrantfile.)
 
 If everything is set up correctly, Vagrant should download and create a virtual box, run the bootstrap script, and set up your dev environment.
+
+Next, run
+<pre>vagrant ssh</pre>
+
+This will SSH you into your Vagrant VM.
