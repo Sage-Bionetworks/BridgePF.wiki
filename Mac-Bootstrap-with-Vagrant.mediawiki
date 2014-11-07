@@ -7,3 +7,18 @@ These are the new bootstrap instructions for setting up a development environmen
 '''JDK 7''' (http://www.oracle.com/technetwork/java/javase/downloads/index.html) - This is pretty much required for all Java development.
 
 '''IDE of your choice''' - I like IntelliJ (https://www.jetbrains.com/idea/). Another popular choice is Eclipse.
+
+'''Oracle VirtualBox''' (https://www.virtualbox.org/) - This is a VM where we will run Bridge. This allows us to develop on any machine, but build and run on a consistent development environment.
+
+'''Vagrant''' (https://www.vagrantup.com/) - Vagrant sets up the development environment on VirtualBox.
+
+
+==Initial Setup==
+
+Checkout the BridgePR project from GitHub, either using "git clone" or by going through your IDE.
+
+In your home directory, add a .sbt/bridge.conf file. For more information on the bridge.conf file, see [[bootstrap#get-a-conf-file]].
+
+Go to the root of your BridgePF clone on your dev machine and run "vagrant up". (You don't need to run "vagrant init", because the BridgePF directory already has a Vagrantfile.)
+
+If everything is set up correctly, Vagrant should download and create a virtual box, run the bootstrap script, and set up your dev environment.
