@@ -1,0 +1,9 @@
+These are the new bootstrap instructions for setting up a development environment on a Mac, using Vagrant to set up a VM to provide a consistent environment for running Bridge. For older bootstrap instructions, see [[bootstrap]].
+
+==Install/Setup Software==
+
+'''git''' - There's already a git executable in /usr/bin. You'll need to run git once to initialize git and all the developer tools you'll need.
+
+'''JDK 7''' (http://www.oracle.com/technetwork/java/javase/downloads/index.html) - This is pretty much required for all Java development.
+
+'''IDE of your choice''' - I like IntelliJ (https://www.jetbrains.com/idea/). Another popular choice is Eclipse.
