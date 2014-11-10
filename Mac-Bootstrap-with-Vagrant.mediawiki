@@ -35,10 +35,8 @@ In the vagrant ssh console, run
 <pre>
 cd /vagrant
 play test
-cd public
-grunt test
 </pre>
 
-The Play framework runs all the Java tests under the test folder (both unit and integration tests), while the Grunt test runs the Jasmine (JavaScript) tests. These are all unit tests.
+The Play framework runs all the Java tests under the test folder (both unit and integration tests). If this passes, then everything is set up properly. In the future, to access and run Bridge, run vagrant up to start your VM, vagrant ssh to log in to your VM, and play to build and test.
 
-If both the Play tests and the Grunt tests succeed, then everything is set up properly. In the future, to access and run Bridge, run vagrant up to start your VM, vagrant ssh to log in to your VM, and play or grunt to build.
+'''TODO:''' Our vagrant bootstrap.sh doesn't include grunt to test the javascript files.
