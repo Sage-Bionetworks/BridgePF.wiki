@@ -50,4 +50,4 @@ $ play debug
 [BridgePF] $ run
 </pre>
 
-This will start the Bridge server running on port 9000 with remote debugging on port 9999. For examples of requests to send, see https://sagebionetworks.jira.com/wiki/display/BRIDGE/Bridge+REST+API. To send raw HTTP requests, use curl, wget, or a tool like Firefox Poster (https://addons.mozilla.org/en-US/firefox/addon/poster/).
+This will start the Bridge server running on port 9000 with remote debugging on port 9999. To find the IP address to your Vagrant VM, run ifconfig and use the IP address for the vboxnet0 network. For examples of requests to send, see https://sagebionetworks.jira.com/wiki/display/BRIDGE/Bridge+REST+API. To send raw HTTP requests, use curl, wget, or a tool like Firefox Poster (https://addons.mozilla.org/en-US/firefox/addon/poster/).
