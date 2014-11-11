@@ -40,3 +40,13 @@ play test
 The Play framework runs all the Java tests under the test folder (both unit and integration tests). If this passes, then everything is set up properly. In the future, to access and run Bridge, run vagrant up to start your VM, vagrant ssh to log in to your VM, and play to build and test.
 
 '''TODO:''' Our vagrant bootstrap.sh doesn't include grunt to test the javascript files.
+
+==Debugging==
+
+In the vagrant console, run
+<pre>
+cd /vagrant
+play debug
+</pre>
+
+This will set up remote debugging on port 9999.
