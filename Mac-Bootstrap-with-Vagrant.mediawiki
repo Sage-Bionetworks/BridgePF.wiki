@@ -45,8 +45,9 @@ The Play framework runs all the Java tests under the test folder (both unit and 
 
 In the vagrant console, run
 <pre>
-cd /vagrant
-play debug
+$ cd /vagrant
+$ play debug
+[BridgePF] $ run
 </pre>
 
-This will set up remote debugging on port 9999.
+This will start the Bridge server with remote debugging on port 9999.
