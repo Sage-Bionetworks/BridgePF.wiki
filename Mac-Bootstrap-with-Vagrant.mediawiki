@@ -15,7 +15,7 @@ These are the new bootstrap instructions for setting up a development environmen
 
 ==Initial Setup==
 
-Checkout the BridgePR project from GitHub, either using "git clone" or by going through your IDE.
+Checkout the BridgePF project from GitHub, either using "git clone" or by going through your IDE.
 
 In your home directory, add a .sbt/bridge.conf file. For more information on the bridge.conf file, see [[bootstrap#get-a-conf-file]].
 
@@ -34,7 +34,7 @@ This will SSH you into your Vagrant VM.
 In the vagrant ssh console, run
 <pre>
 cd /vagrant
-play test
+activator test
 </pre>
 
 The Play framework runs all the Java tests under the test folder (both unit and integration tests). If this passes, then everything is set up properly. In the future, to access and run Bridge, run vagrant up to start your VM, vagrant ssh to log in to your VM, and play to build and test.
@@ -46,8 +46,7 @@ The Play framework runs all the Java tests under the test folder (both unit and 
 In the vagrant console, run
 <pre>
 $ cd /vagrant
-$ play debug
-[BridgePF] $ run
+$ activator -jvm-debug 9999 run
 </pre>
 
 This will start the Bridge server running on port 9000 with remote debugging on port 9999. To find the IP address to your Vagrant VM, run ifconfig and use the IP address for the vboxnet0 network. For examples of requests to send, see https://sagebionetworks.jira.com/wiki/display/BRIDGE/Bridge+REST+API. To send raw HTTP requests, use curl, wget, or a tool like Firefox Poster (https://addons.mozilla.org/en-US/firefox/addon/poster/).
