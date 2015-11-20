@@ -17,7 +17,7 @@ These are the new bootstrap instructions for setting up a development environmen
 
 Checkout the BridgePF project from GitHub, either using "git clone" or by going through your IDE.
 
-In your home directory, add a .sbt/bridge.conf file. For more information on the bridge.conf file, see [[bootstrap#get-a-conf-file]].
+In your home directory, add a .bridge/bridge-server.conf file. For more information on the bridge.conf file, see [[bootstrap#get-a-conf-file]].
 
 Go to the root of your BridgePF clone on your dev machine and run
 <pre>vagrant up</pre>
