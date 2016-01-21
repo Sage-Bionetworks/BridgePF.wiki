@@ -1,3 +1,5 @@
+'''DO NOT FOLLOW THESE INSTRUCTIONS!''' Installing VirtualBox will break Cisco AnyConnect, and the only way to fix it is to re-image your machine. Updated instructions to follow.
+
 These are the new bootstrap instructions for setting up a development environment on a Mac, using Vagrant to set up a VM to provide a consistent environment for running Bridge. For older bootstrap instructions, see [[bootstrap]].
 
 ==Install/Setup Software==
@@ -8,7 +10,7 @@ These are the new bootstrap instructions for setting up a development environmen
 
 '''IDE of your choice''' - I like IntelliJ (https://www.jetbrains.com/idea/). Another popular choice is Eclipse.
 
-'''Oracle VirtualBox''' (https://www.virtualbox.org/) - This is a VM where we will run Bridge. This allows us to develop on any machine, but build and run on a consistent development environment.
+'''Oracle VirtualBox''' (https://www.virtualbox.org/) - This is a VM where we will run Bridge. This allows us to develop on any machine, but build and run on a consistent development environment. '''DO NOT INSTALL THIS!''' This will break your VPN.
 
 '''Vagrant''' (https://www.vagrantup.com/) - Vagrant sets up the development environment on VirtualBox.
 
