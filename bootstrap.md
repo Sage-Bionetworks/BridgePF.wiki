@@ -1,10 +1,8 @@
-### Getting a dev environment set up
+### Install/Setup Software
 
-This bootstrap was tested on a new Ubuntu 14.04 machine. It's the bare minimum to get an environment running (e.g. I would install Ruby using rbenv, and fix node so it does not require sudo to run). On a Mac, use the package manager of your choice (e.g. brew). All of this is in the terminal, assuming you start in your home directory.
+**git** - _Mac:_ There's already a git executable in /usr/bin. You'll need to run git once to initialize git and all the developer tools you'll need. _Linux:_ ???
 
-#### Install Java
-
-    sudo apt-get install openjdk-7-jdk
+**JDK 8** (http://www.oracle.com/technetwork/java/javase/downloads/index.html) - This is pretty much required for all Java development.
 
 On a Mac, if you use Oracle Java, you need to install [Java Cryptography Extension (JCE) Unlimited Strength Jurisdiction Policy Files](http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html).
 
@@ -13,6 +11,8 @@ It may not be obvious where these JAR files need to be copied. You can start by 
     find . -name local_policy.jar
 
 You're replacing `local_policy.jar` and `US_export_policy.jar` in these folders.
+
+**IDE of your choice** - I like IntelliJ (https://www.jetbrains.com/idea/). Another popular choice is Eclipse. 
 
 #### Install Ruby and SASS
 
