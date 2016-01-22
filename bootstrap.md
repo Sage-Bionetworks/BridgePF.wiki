@@ -6,7 +6,7 @@
 
 On a Mac, if you use Oracle Java, you need to install [Java Cryptography Extension (JCE) Unlimited Strength Jurisdiction Policy Files](http://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html).
 
-It may not be obvious where these JAR files need to be copied. You can start by searching for the existing files at the root of your file system:
+You need to install these JARs to $JAVA_HOME/jre/lib/security/ If that doesn't work for you, you can search for the existing files at the root of your file system:
 
     find . -name local_policy.jar
 
