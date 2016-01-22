@@ -12,7 +12,11 @@ It may not be obvious where these JAR files need to be copied. You can start by 
 
 You're replacing `local_policy.jar` and `US_export_policy.jar` in these folders.
 
-**IDE of your choice** - I like IntelliJ (https://www.jetbrains.com/idea/). Another popular choice is Eclipse. 
+**IDE of your choice** - I like IntelliJ (https://www.jetbrains.com/idea/). Another popular choice is Eclipse.
+
+**Play Framework** (https://www.playframework.com/) - Currently needed to run Bridge Server. There is no installer. You just download the ZIP file and unzip it to wherever you want to install it. Also add it to your PATH so you can run activator from the command-line and add the following to your env vars
+
+SBT_OPTS="-Xmx2000M -Xss2M -XX:+UseConcMarkSweepGC -XX:+CMSClassUnloadingEnabled"
 
 #### Install Ruby and SASS
 
