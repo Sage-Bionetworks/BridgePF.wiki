@@ -26,7 +26,13 @@ Checkout the BridgePF project from GitHub, either using "git clone" or by going 
 
 Before Bridge will run, you will need a local `~/.bridge/bridge-server.conf` file with the passwords to the services the application uses (AWS, Stormpath, etc.). This is not in version control. If you work for Sage, contact a team member to get the contents of this file. If you are developing externally, you will need to create accounts and API keys with these external services in order for Bridge to work. See the `conf/bridge.conf` file for all the properties that are going to need to be created and set.
 
-Go to your BridgePF directory and run "activator compile" to make sure everything is set up properly. To run unit tests, "activator test" (this will take 20-30 min). To run Bridge Server, "activator run", then browse to http://localhost:9000/ to load the server.
+Go to your BridgePF directory and run "activator compile" to make sure everything is set up properly. To run unit tests, "activator test" (this will take 20-30 min).
+
+Before running Bridge Server, make sure redis is running (see section above). Then, run "activator run", then browse to http://localhost:9000/ to load the server.
+
+_NOTE:_ "activator test" is needed to bootstrap your DynamoDB tables. For whatever reason, "activator run" won't do this. See https://sagebionetworks.jira.com/browse/BRIDGE-1646 Workaround: You can run "activator test" just until all DDB tables are created, then stop the tests. (Or just wait until the tests are finished.)
+
+_NOTE:_ The DDB bootstrapper will by default create your DynamoDB tables (and all other AWS resources) in US West (N Virginia).
 
 ### Debugging
 
