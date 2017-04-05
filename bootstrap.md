@@ -34,6 +34,7 @@ Checkout the BridgePF project from GitHub, either using "git clone" or by going 
 Before Bridge will run, you will need a local `~/.bridge/bridge-server.conf` file with the passwords to the services the application uses (AWS, Stormpath, etc.). This is not in version control. If you work for Sage, contact a team member to get the contents of this file. If you are developing externally, you will need to create accounts and API keys with these external services in order for Bridge to work. See the `conf/bridge.conf` file for all the properties that are going to need to be created and set.
 
 You'll also need to add the following 3 config lines:
+
     hibernate.connection.password = your password here
     hibernate.connection.url = jdbc:mysql://localhost:3306/your-db-name-here
     hibernate.connection.username = your username here
@@ -41,6 +42,7 @@ You'll also need to add the following 3 config lines:
 ### Bootstrap SQL Database
 
 Run the following queries:
+
     CREATE TABLE `SharedModuleMetadata` (
       `id` VARCHAR(60) NOT NULL,
       `licenseRestricted` TINYINT NOT NULL DEFAULT 0,
