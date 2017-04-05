@@ -20,6 +20,13 @@ SBT_OPTS="-Xmx2000M -Xss2M -XX:+UseConcMarkSweepGC -XX:+CMSClassUnloadingEnabled
 
 **Redis** - Used by Bridge Server as a cache. _Mac:_ "sudo port install redis". Type "redis-server" to start.
 
+**MySQL Server** - (https://dev.mysql.com/downloads/mysql/) For local testing of SQL stuff. The alternative is to spin up an Amazon RDS instance.
+* Note the username and password on install.
+* To launch on OS X, go to System Preferences, MySQL, click Start MySQL Server. (Optionally, check/uncheck Automatically Start MySQL Server on Startup.)
+* MySQL CLI comes with MySQL Server. To use, add /usr/local/mysql/bin to path. To connect, run "mysql -u (username) -p".
+* On your first connect, you'll need to reset your password with "SET PASSWORD FOR '(username)'@'localhost' = PASSWORD('(new password)');"
+* Optionally install MySQL Workbench, a GUI for MySQL (https://dev.mysql.com/downloads/workbench/)
+
 ### Initial Setup
 
 Checkout the BridgePF project from GitHub, either using "git clone" or by going through your IDE.
