@@ -33,6 +33,41 @@ Checkout the BridgePF project from GitHub, either using "git clone" or by going 
 
 Before Bridge will run, you will need a local `~/.bridge/bridge-server.conf` file with the passwords to the services the application uses (AWS, Stormpath, etc.). This is not in version control. If you work for Sage, contact a team member to get the contents of this file. If you are developing externally, you will need to create accounts and API keys with these external services in order for Bridge to work. See the `conf/bridge.conf` file for all the properties that are going to need to be created and set.
 
+You'll also need to add the following 3 config lines:
+    hibernate.connection.password = your password here
+    hibernate.connection.url = jdbc:mysql://localhost:3306/your-db-name-here
+    hibernate.connection.username = your username here
+
+### Bootstrap SQL Database
+
+Run the following queries:
+    CREATE TABLE `SharedModuleMetadata` (
+      `id` VARCHAR(60) NOT NULL,
+      `licenseRestricted` TINYINT NOT NULL DEFAULT 0,
+      `name` VARCHAR(255) NULL,
+      `notes` TEXT NULL,
+      `os` VARCHAR(60) NULL,
+      `published` TINYINT NOT NULL DEFAULT 0,
+      `schemaId` VARCHAR(60) NULL,
+      `schemaRevision` INT UNSIGNED NULL,
+      `surveyCreatedOn` BIGINT UNSIGNED NULL,
+      `surveyGuid` VARCHAR(36) NULL,
+      `version` INT UNSIGNED NOT NULL,
+      PRIMARY KEY (`id`, `version`));
+
+    CREATE TABLE `SharedModuleTags` (
+      `id` VARCHAR(60) NOT NULL,
+      `tag` VARCHAR(255) NOT NULL,
+      `version` INT UNSIGNED NOT NULL,
+      INDEX `MetadataKey_idx` (`id` ASC, `version` ASC),
+      CONSTRAINT `MetadataKey`
+        FOREIGN KEY (`id` , `version`)
+        REFERENCES `SharedModuleMetadata` (`id` , `version`)
+        ON DELETE CASCADE
+        ON UPDATE CASCADE);
+
+### Running BridgePF
+
 Go to your BridgePF directory and run "activator compile" to make sure everything is set up properly. To run unit tests, "activator test" (this will take 20-30 min).
 
 Before running Bridge Server, make sure redis is running (see section above). Then, run "activator run", then browse to http://localhost:9000/ to load the server.
