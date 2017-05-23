@@ -68,6 +68,76 @@ Run the following queries:
         ON DELETE CASCADE
         ON UPDATE CASCADE);
 
+### MySQL Auth
+
+To use MySQL auth locally, you'll need to create the following tables in your DB:
+
+    CREATE TABLE `Accounts` (
+      `id` VARCHAR(255) NOT NULL,
+      `studyId` VARCHAR(255) NOT NULL,
+      `email` VARCHAR(255) NOT NULL,
+      `createdOn` BIGINT NOT NULL,
+      `healthCode` VARCHAR(255) NULL,
+      `healthId` VARCHAR(255) NULL,
+      `modifiedOn` BIGINT NOT NULL,
+      `firstName` VARCHAR(255) NULL,
+      `lastName` VARCHAR(255) NULL,
+      `passwordAlgorithm` ENUM('STORMPATH_HMAC_SHA_256', 'BCRYPT', 'PBKDF2_HMAC_SHA_256') NULL,
+      `passwordHash` VARCHAR(255) NULL,
+      `passwordModifiedOn` BIGINT NOT NULL,
+      `status` ENUM('DISABLED', 'ENABLED', 'UNVERIFIED') NOT NULL DEFAULT 'UNVERIFIED',
+      PRIMARY KEY (`id`),
+      UNIQUE INDEX `Accounts-StudyId-Email-Index` (`studyId` ASC, `email` ASC),
+      INDEX `Accounts-StudyId-Index` (`studyId` ASC),
+      INDEX `Accounts-HealthCode-Index` (`healthCode` ASC))
+      CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+
+    CREATE TABLE `AccountAttributes` (
+      `accountId` VARCHAR(255) NOT NULL,
+      `attributeKey` VARCHAR(255) NOT NULL,
+      `attributeValue` VARCHAR(255) NOT NULL,
+      PRIMARY KEY (`accountId`, `attributeKey`),
+      INDEX `AccountAttributes-AccountId-Index` (`accountId` ASC),
+      CONSTRAINT `AccountAttributes-Id-Constraint`
+        FOREIGN KEY (`accountId`)
+        REFERENCES `Accounts` (`id`)
+        ON DELETE CASCADE)
+      CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+
+    CREATE TABLE `AccountConsents` (
+      `accountId` VARCHAR(255) NOT NULL,
+      `subpopulationGuid` VARCHAR(255) NOT NULL,
+      `signedOn` BIGINT NOT NULL,
+      `birthdate` VARCHAR(255) NOT NULL,
+      `consentCreatedOn` BIGINT NOT NULL,
+      `name` VARCHAR(255) NOT NULL,
+      `signatureImageData` MEDIUMTEXT NULL,
+      `signatureImageMimeType` VARCHAR(255) NULL,
+      `withdrewOn` BIGINT NULL,
+      PRIMARY KEY (`accountId`, `subpopulationGuid`, `signedOn`),
+      INDEX `AccountConsents-AccountId-SubpopGuid-Index` (`accountId` ASC, `subpopulationGuid` ASC),
+      INDEX `AccountConsents-AccountId-Index` (`accountId` ASC),
+      CONSTRAINT `AccountConsents-Id-Constrant`
+        FOREIGN KEY (`accountId`)
+        REFERENCES `Accounts` (`id`)
+        ON DELETE CASCADE)
+      CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+
+    CREATE TABLE `AccountRoles` (
+      `accountId` VARCHAR(255) NOT NULL,
+      `role` ENUM('DEVELOPER', 'RESEARCHER', 'ADMIN', 'TEST_USERS', 'WORKER') NOT NULL,
+      PRIMARY KEY (`accountId`, `role`),
+      INDEX `AccountRoles-AccountId-Index` (`accountId` ASC),
+      CONSTRAINT `AccountRoles-Id-Constraint`
+        FOREIGN KEY (`accountId`)
+        REFERENCES `Accounts` (`id`)
+        ON DELETE CASCADE)
+      CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+
+Then, to enable, add the following line to your bridge-server.conf:
+
+    auth.provider = mysql
+
 ### Running BridgePF
 
 Go to your BridgePF directory and run "activator compile" to make sure everything is set up properly. To run unit tests, "activator test" (this will take 20-30 min).
