@@ -143,6 +143,7 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
 Then, to enable, add the following line to your bridge-server.conf:
 
     auth.provider = mysql
+    auth.create.mysql.accounts = true
 
 ### Running BridgePF
 
