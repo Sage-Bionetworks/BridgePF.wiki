@@ -93,6 +93,7 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
       `passwordModifiedOn` BIGINT NOT NULL,
       `status` ENUM('DISABLED', 'ENABLED', 'UNVERIFIED') NOT NULL DEFAULT 'UNVERIFIED',
       `version` INT UNSIGNED NOT NULL DEFAULT 0,
+      `clientData` TEXT NULL,
       PRIMARY KEY (`id`),
       UNIQUE INDEX `Accounts-StudyId-Email-Index` (`studyId` ASC, `email` ASC),
       INDEX `Accounts-StudyId-Index` (`studyId` ASC),
