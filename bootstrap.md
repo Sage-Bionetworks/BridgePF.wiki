@@ -72,10 +72,6 @@ Run the following queries:
 
 MySQL Auth will be available once https://github.com/Sage-Bionetworks/BridgePF/pull/1458 is merged.
 
-Known limitations:
-
-* Email Workflow is not yet enabled. verifyEmail and resetPassword are not yet implemented. To verify email, you'll need to edit the database directly. To reset password, you can use email sign-in as a workaround.
-
 To use MySQL auth locally, you'll need to create the following tables in your DB:
 
     CREATE TABLE `Accounts` (
