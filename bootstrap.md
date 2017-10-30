@@ -78,6 +78,10 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
       `id` VARCHAR(255) NOT NULL,
       `studyId` VARCHAR(255) NOT NULL,
       `email` VARCHAR(255) NOT NULL,
+      `phone` VARCHAR(20) NULL,
+      `phoneRegion` VARCHAR(2) NULL,
+      `phoneVerified` BOOLEAN NULL,
+      `emailVerified` BOOLEAN NULL,
       `createdOn` BIGINT NOT NULL,
       `healthCode` VARCHAR(255) NULL,
       `healthId` VARCHAR(255) NULL,
@@ -95,6 +99,7 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
       `reauthTokenModifiedOn` BIGINT NULL;
       PRIMARY KEY (`id`),
       UNIQUE INDEX `Accounts-StudyId-Email-Index` (`studyId` ASC, `email` ASC),
+      UNIQUE INDEX `Accounts-StudyId-Phone-Index` (`studyId` ASC, `phone` ASC),
       INDEX `Accounts-StudyId-Index` (`studyId` ASC),
       INDEX `Accounts-HealthCode-Index` (`healthCode` ASC))
       CHARACTER SET utf8 COLLATE utf8_unicode_ci;
