@@ -96,7 +96,7 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
       `clientData` MEDIUMTEXT NULL,
       `reauthTokenAlgorithm` ENUM('STORMPATH_HMAC_SHA_256', 'BCRYPT', 'PBKDF2_HMAC_SHA_256') NULL,
       `reauthTokenHash` VARCHAR(255) NULL,
-      `reauthTokenModifiedOn` BIGINT NULL;
+      `reauthTokenModifiedOn` BIGINT NULL,
       PRIMARY KEY (`id`),
       UNIQUE INDEX `Accounts-StudyId-Email-Index` (`studyId` ASC, `email` ASC),
       UNIQUE INDEX `Accounts-StudyId-Phone-Index` (`studyId` ASC, `phone` ASC),
