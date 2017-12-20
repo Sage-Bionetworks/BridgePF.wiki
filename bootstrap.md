@@ -70,8 +70,6 @@ Run the following queries:
 
 ### MySQL Auth
 
-MySQL Auth will be available once https://github.com/Sage-Bionetworks/BridgePF/pull/1458 is merged.
-
 To use MySQL auth locally, you'll need to create the following tables in your DB:
 
     CREATE TABLE `Accounts` (
@@ -145,11 +143,6 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
         REFERENCES `Accounts` (`id`)
         ON DELETE CASCADE)
       CHARACTER SET utf8 COLLATE utf8_unicode_ci;
-
-Then, to enable, add the following line to your bridge-server.conf:
-
-    auth.provider = mysql
-    auth.create.mysql.accounts = true
 
 ### Running BridgePF
 
