@@ -62,7 +62,7 @@ Note: See https://sagebionetworks.jira.com/browse/BRIDGE-1999 for long-term plan
 
     Once that user receives that email and resets their password, they will be able to sign in and use their account.
 
-Note: Create User can currently only create accounts in the same study as the admin. The only known workaround is to signUp in the other study and edit the database directly. TODO add JIRA here.
+Note: Create User can currently only create accounts in the same study as the admin. The only known workaround is to signUp in the other study and edit the database directly. See https://sagebionetworks.jira.com/browse/BRIDGE-2085
 
 # Creating Consented Participants
 
