@@ -20,6 +20,8 @@ Your account now has admin privileges. And now that you have admin privileges, y
 
 Note: Most admin account APIs are global. As such, you generally don't need to make admin accounts for each study, and you definitely should not create an admin account on a production server for anyone outside of Sage.
 
+Note: See https://sagebionetworks.jira.com/browse/BRIDGE-1999 for long-term plans to bootstrap the initial admin user without requiring direct DB access.
+
 # Creating privileged accounts
 
 1. Using an HTTP tool such as [Postman](https://www.getpostman.com/), sign in to your Bridge Server with your admin account. This can be done using `POST /v3/auth/signIn`:
