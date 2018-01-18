@@ -66,4 +66,33 @@ Note: Create User can currently only create accounts in the same study as the ad
 
 # Creating Consented Participants
 
-TODO
+This step is primarily useful when a dev creates a test user for testing purposes. In the real world, sign-up and consent will be done through an app or a web portal.
+
+1. Using an HTTP tool such as [Postman](https://www.getpostman.com/), make a `POST /v3/auth/signUp` to Bridge server:
+
+        {
+          "study":"api",
+          "email":"example@example.com",
+          "password":"n0t_a_r3al_p@ssword"
+        }
+
+    Again, substituting the email address with a real one. You can use the plus trick (example+test1@example.com, example+test2@example.com, etc) to associate multiple accounts to the same email address.
+2. This will send a verification email to the given email address. Check that email and click the link to verify the account.
+3. Sign in to Bridge server by making a `POST /v3/auth/signIn` request:
+
+        {
+          "study":"api",
+          "email":"example@example.com",
+          "password":"n0t_a_r3al_p@ssword"
+        }
+
+    This will sign you in, and then throw a 412 Precondition Failed, which means you're not consented.
+4. Consent by making a `POST /v3/consents/signature` request:
+
+        {
+          "name":"Eggplant McTester",
+          "birthdate":"1997-03-09",
+          "scope":"all_qualified_researchers"
+        }
+
+    Your account is now verified and consented.
