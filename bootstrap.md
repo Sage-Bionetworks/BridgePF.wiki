@@ -158,4 +158,4 @@ _NOTE:_ The DDB bootstrapper will by default create your DynamoDB tables (and al
 
 Run "activator -jvm-debug 9999 run"
 
-This will start the Bridge server running on port 9000 with remote debugging on port 9999. For examples of requests to send, see https://sagebionetworks.jira.com/wiki/display/BRIDGE/Bridge+REST+API. To send raw HTTP requests, use curl, wget, or a tool like Firefox Poster (https://addons.mozilla.org/en-US/firefox/addon/poster/).
+This will start the Bridge server running on port 9000 with remote debugging on port 9999. For examples of requests to send, see https://developer.sagebridge.org/articles/rest.html. To send raw HTTP requests, use curl, wget, or a tool like [Postman](https://www.getpostman.com/).
