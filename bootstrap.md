@@ -2,7 +2,7 @@
 
 **git** - _Mac:_ There's already a git executable in /usr/bin. You'll need to run git once to initialize git and all the developer tools you'll need. _Linux:_ ???
 
-**JDK 8** (http://www.oracle.com/technetwork/java/javase/downloads/index.html) - This is pretty much required for all Java development.
+**[JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)** - This is pretty much required for all Java development.
 
 On a Mac, if you use Oracle Java, you need to install [Java Cryptography Extension (JCE) Unlimited Strength Jurisdiction Policy Files](http://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html).
 
@@ -12,20 +12,22 @@ You need to install these JARs to $JAVA_HOME/jre/lib/security/ If that doesn't w
 
 You're replacing `local_policy.jar` and `US_export_policy.jar` in these folders.
 
-**IDE of your choice** - I like IntelliJ (https://www.jetbrains.com/idea/). Another popular choice is Eclipse.
+**IDE of your choice** - I like [IntelliJ](https://www.jetbrains.com/idea/). Note: To get IntelliJ and Play to play nicely together, you'll need [sbt-idea](https://github.com/mpeltonen/sbt-idea). Follow the instructions on that page to get things working. Then in the root of your BridgePF project, run `sbt gen-idea`.
 
-**Play Framework** (https://www.playframework.com/) - Currently needed to run Bridge Server. There is no installer. You just download the ZIP file and unzip it to wherever you want to install it. Also add it to your PATH so you can run activator from the command-line and add the following to your env vars
+Another popular choice is Eclipse.
+
+**[Play Framework](https://www.playframework.com/)** - Currently needed to run Bridge Server. There is no installer. You just download the ZIP file and unzip it to wherever you want to install it. Also add it to your PATH so you can run activator from the command-line and add the following to your env vars
 
 SBT_OPTS="-Xmx2000M -Xss2M -XX:+UseConcMarkSweepGC -XX:+CMSClassUnloadingEnabled"
 
 **Redis** - Used by Bridge Server as a cache. _Mac:_ "sudo port install redis". Type "redis-server" to start.
 
-**MySQL Server** - (https://dev.mysql.com/downloads/mysql/) For local testing of SQL stuff. The alternative is to spin up an Amazon RDS instance.
+**[MySQL Server](https://dev.mysql.com/downloads/mysql/)** - For local testing of SQL stuff. The alternative is to spin up an Amazon RDS instance.
 * Note the username and password on install.
 * To launch on OS X, go to System Preferences, MySQL, click Start MySQL Server. (Optionally, check/uncheck Automatically Start MySQL Server on Startup.)
 * MySQL CLI comes with MySQL Server. To use, add /usr/local/mysql/bin to path. To connect, run "mysql -u (username) -p".
 * On your first connect, you'll need to reset your password with "SET PASSWORD FOR '(username)'@'localhost' = PASSWORD('(new password)');"
-* Optionally install MySQL Workbench, a GUI for MySQL (https://dev.mysql.com/downloads/workbench/)
+* Optionally install [MySQL Workbench](https://dev.mysql.com/downloads/workbench/), a GUI for MySQL.
 
 ### Initial Setup
 
@@ -158,4 +160,4 @@ _NOTE:_ The DDB bootstrapper will by default create your DynamoDB tables (and al
 
 Run "activator -jvm-debug 9999 run"
 
-This will start the Bridge server running on port 9000 with remote debugging on port 9999. For examples of requests to send, see https://developer.sagebridge.org/articles/rest.html. To send raw HTTP requests, use curl, wget, or a tool like [Postman](https://www.getpostman.com/).
+This will start the Bridge server running on port 9000 with remote debugging on port 9999. For examples of requests to send, see our [API docs](https://developer.sagebridge.org/articles/rest.html). To send raw HTTP requests, use curl, wget, or a tool like [Postman](https://www.getpostman.com/).
