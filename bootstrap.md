@@ -100,6 +100,7 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
       PRIMARY KEY (`id`),
       UNIQUE INDEX `Accounts-StudyId-Email-Index` (`studyId` ASC, `email` ASC),
       UNIQUE INDEX `Accounts-StudyId-Phone-Index` (`studyId` ASC, `phone` ASC),
+      UNIQUE INDEX `Accounts-StudyId-HealthCode-Index` (`studyId` ASC, `healthCode` ASC),
       INDEX `Accounts-StudyId-Index` (`studyId` ASC),
       INDEX `Accounts-HealthCode-Index` (`healthCode` ASC))
       CHARACTER SET utf8 COLLATE utf8_unicode_ci;
