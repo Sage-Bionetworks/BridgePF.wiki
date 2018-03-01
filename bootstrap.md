@@ -97,10 +97,16 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
       `reauthTokenAlgorithm` ENUM('STORMPATH_HMAC_SHA_256', 'BCRYPT', 'PBKDF2_HMAC_SHA_256') NULL,
       `reauthTokenHash` VARCHAR(255) NULL,
       `reauthTokenModifiedOn` BIGINT NULL,
+      `timeZone` varchar(6) NULL,
+      `sharingScope` ENUM('NO_SHARING', 'SPONSORS_AND_PARTNERS', 'ALL_QUALIFIED_RESEARCHERS') NULL,
+      `notifyByEmail` BOOLEAN NULL DEFAULT 1,
+      `externalId` VARCHAR(255) NULL,
+      `migrationVersion` INT UNSIGNED NOT NULL DEFAULT 0,
       PRIMARY KEY (`id`),
       UNIQUE INDEX `Accounts-StudyId-Email-Index` (`studyId` ASC, `email` ASC),
       UNIQUE INDEX `Accounts-StudyId-Phone-Index` (`studyId` ASC, `phone` ASC),
       UNIQUE INDEX `Accounts-StudyId-HealthCode-Index` (`studyId` ASC, `healthCode` ASC),
+      UNIQUE INDEX `Accounts-StudyId-ExternalId-Index` ON Accounts (`studyId` ASC, `externalId` ASC),
       INDEX `Accounts-StudyId-Index` (`studyId` ASC),
       INDEX `Accounts-HealthCode-Index` (`healthCode` ASC))
       CHARACTER SET utf8 COLLATE utf8_unicode_ci;
@@ -146,6 +152,28 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
         REFERENCES `Accounts` (`id`)
         ON DELETE CASCADE)
       CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+
+    CREATE TABLE `AccountDataGroups` (
+      `accountId` VARCHAR(255) NOT NULL,
+      `dataGroup` VARCHAR(255) NOT NULL,
+      PRIMARY KEY (`accountId`, `dataGroup`),
+      INDEX `AccountDataGroups-AccountId-Index` (`accountId` ASC),
+      CONSTRAINT `AccountDataGroups-Id-Constraint`
+        FOREIGN KEY (`accountId`)
+        REFERENCES `Accounts` (`id`)
+        ON DELETE CASCADE)
+      CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+    
+    CREATE TABLE `AccountLanguages` (
+      `accountId` VARCHAR(255) NOT NULL,
+      `language` VARCHAR(255) NOT NULL,
+      PRIMARY KEY (`accountId`, `language`),
+      INDEX `AccountLanguages-AccountId-Index` (`accountId` ASC),
+      CONSTRAINT `AccountLanguages-Id-Constraint`
+        FOREIGN KEY (`accountId`)
+        REFERENCES `Accounts` (`id`)
+        ON DELETE CASCADE)
+      CHARACTER SET utf8 COLLATE utf8_unicode_ci;  
 
 ### Running BridgePF
 
