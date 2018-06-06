@@ -127,7 +127,7 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
       `accountId` VARCHAR(255) NOT NULL,
       `subpopulationGuid` VARCHAR(255) NOT NULL,
       `signedOn` BIGINT NOT NULL,
-      `birthdate` VARCHAR(255) NOT NULL,
+      `birthdate` VARCHAR(255) NULL,
       `consentCreatedOn` BIGINT NOT NULL,
       `name` VARCHAR(255) NOT NULL,
       `signatureImageData` MEDIUMTEXT NULL,
