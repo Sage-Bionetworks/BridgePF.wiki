@@ -11,6 +11,7 @@ Feel free to check out conf/routes in your BridgePF project follow along the cod
 2. Find file legacy-survey-encrypted in [Integration Tests](https://github.com/Sage-Bionetworks/BridgeIntegrationTests/tree/develop/src/test/resources/upload-test/local).
 
 3. Request an upload session from Bridge.
+    ```
     POST http://localhost:9000/v3/uploads
     {
       "name":"legacy-survey-encrypted",
@@ -18,16 +19,17 @@ Feel free to check out conf/routes in your BridgePF project follow along the cod
       "contentType":"application/zip",
       "contentMd5":"c4LAe/36wqQAMXPyKnKm6w=="
     }
-
-This will return an upload ID and an S3 URL. This will also create an entry in the local-(username)-Upload2 table in DynamoDB.
+    ```
+    
+    This will return an upload ID and an S3 URL. This will also create an entry in the local-(username)-Upload2 table in DynamoDB.
 
 2. PUT this file (legacy-survey-encrypted) to the S3 URL. Your request needs to include the following headers, all of which need to match the values from the previous step
-* Content-Type
-* Content-MD5
+    * Content-Type
+    * Content-MD5
 
-3. POST http://localhost:9000/v3/uploads/{uploadId}/complete
-
-This will kick off an asynchronous request to process your upload. You can follow along the logs to see if it's successful, or you can GET http://localhost:9000/v3/uploadstatuses/{uploadId}. This will update the entry in DynamoDB table local-(username)-Upload2 and create a corresponding entry in local-(username)-HealthDataRecord3.
+3. `POST http://localhost:9000/v3/uploads/{uploadId}/complete`
+    
+    This will kick off an asynchronous request to process your upload. You can follow along the logs to see if it's successful, or you can GET http://localhost:9000/v3/uploadstatuses/{uploadId}. This will update the entry in DynamoDB table local-(username)-Upload2 and create a corresponding entry in local-(username)-HealthDataRecord3.
 
 When you've completed these steps, you'll have uploaded some test data to Bridge. Knowing how to do this will be useful for testing upload stuff end to end. If you find yourself uploading a lot of test data (which is likely), feel free to write a script to simplify the process.
 
