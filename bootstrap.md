@@ -12,7 +12,7 @@ You need to install these JARs to $JAVA_HOME/jre/lib/security/ If that doesn't w
 
 You're replacing `local_policy.jar` and `US_export_policy.jar` in these folders.
 
-**IDE of your choice** - I like [IntelliJ](https://www.jetbrains.com/idea/). Note: To get IntelliJ and Play to play nicely together, you'll need [sbt-idea](https://github.com/mpeltonen/sbt-idea). Follow the instructions on [this page](https://github.com/Sage-Bionetworks/BridgePF/wiki/IntelliJ-Play-Integration-Instructions) to get things working. Then in the root of your BridgePF project, run `sbt gen-idea`.
+**IDE of your choice** - I like [IntelliJ](https://www.jetbrains.com/idea/). Note: To get IntelliJ and Play to play nicely together, you'll need [sbt-idea](https://github.com/mpeltonen/sbt-idea). Follow the instructions on [this page](https://github.com/Sage-Bionetworks/BridgePF/wiki/IntelliJ-Play-Integration-Instructions) to get things working.
 
 Another popular choice is Eclipse.
 
