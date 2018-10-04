@@ -57,6 +57,7 @@ Run the following queries:
       `surveyCreatedOn` BIGINT UNSIGNED NULL,
       `surveyGuid` VARCHAR(36) NULL,
       `version` INT UNSIGNED NOT NULL,
+      `deleted` BOOLEAN NOT NULL DEFAULT FALSE,
       PRIMARY KEY (`id`, `version`));
 
     CREATE TABLE `SharedModuleTags` (
