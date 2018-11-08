@@ -176,6 +176,17 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
         ON DELETE CASCADE)
       CHARACTER SET utf8 COLLATE utf8_unicode_ci;  
 
+    CREATE TABLE `Substudies` (
+      `id` VARCHAR(60) NOT NULL,
+      `studyId` VARCHAR(60) NOT NULL,
+      `name` VARCHAR(255) NULL,
+      `version` int(10) unsigned NOT NULL DEFAULT '0',
+      `deleted` tinyint(1) DEFAULT 0,
+      `createdOn` bigint(20) NOT NULL,
+      `modifiedOn` bigint(20) NOT NULL,
+      PRIMARY KEY (`id`, `studyId`)),
+      CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+
 ### Running BridgePF
 
 Go to your BridgePF directory and run "activator compile" to make sure everything is set up properly. To run unit tests, "activator test" (this will take 20-30 min).
