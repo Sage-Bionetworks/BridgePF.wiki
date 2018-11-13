@@ -184,8 +184,8 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
       `deleted` tinyint(1) DEFAULT 0,
       `createdOn` bigint(20) NOT NULL,
       `modifiedOn` bigint(20) NOT NULL,
-      PRIMARY KEY (`id`, `studyId`)),
-      CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+      PRIMARY KEY (`id`, `studyId`)
+    ), CHARACTER SET utf8 COLLATE utf8_unicode_ci;
 
     CREATE TABLE `AccountsSubstudies` (
       `studyId` VARCHAR(60) NOT NULL,
