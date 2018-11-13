@@ -121,8 +121,8 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
       CONSTRAINT `AccountAttributes-Id-Constraint`
         FOREIGN KEY (`accountId`)
         REFERENCES `Accounts` (`id`)
-        ON DELETE CASCADE)
-      CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+        ON DELETE CASCADE
+    ) CHARACTER SET utf8 COLLATE utf8_unicode_ci;
 
     CREATE TABLE `AccountConsents` (
       `accountId` VARCHAR(255) NOT NULL,
@@ -140,8 +140,8 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
       CONSTRAINT `AccountConsents-Id-Constrant`
         FOREIGN KEY (`accountId`)
         REFERENCES `Accounts` (`id`)
-        ON DELETE CASCADE)
-      CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+        ON DELETE CASCADE
+    ) CHARACTER SET utf8 COLLATE utf8_unicode_ci;
 
     CREATE TABLE `AccountRoles` (
       `accountId` VARCHAR(255) NOT NULL,
@@ -151,8 +151,8 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
       CONSTRAINT `AccountRoles-Id-Constraint`
         FOREIGN KEY (`accountId`)
         REFERENCES `Accounts` (`id`)
-        ON DELETE CASCADE)
-      CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+        ON DELETE CASCADE
+    ) CHARACTER SET utf8 COLLATE utf8_unicode_ci;
 
     CREATE TABLE `AccountDataGroups` (
       `accountId` VARCHAR(255) NOT NULL,
@@ -162,8 +162,8 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
       CONSTRAINT `AccountDataGroups-Id-Constraint`
         FOREIGN KEY (`accountId`)
         REFERENCES `Accounts` (`id`)
-        ON DELETE CASCADE)
-      CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+        ON DELETE CASCADE
+    ) CHARACTER SET utf8 COLLATE utf8_unicode_ci;
     
     CREATE TABLE `AccountLanguages` (
       `accountId` VARCHAR(255) NOT NULL,
@@ -173,8 +173,8 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
       CONSTRAINT `AccountLanguages-Id-Constraint`
         FOREIGN KEY (`accountId`)
         REFERENCES `Accounts` (`id`)
-        ON DELETE CASCADE)
-      CHARACTER SET utf8 COLLATE utf8_unicode_ci;  
+        ON DELETE CASCADE
+    ) CHARACTER SET utf8 COLLATE utf8_unicode_ci;  
 
     CREATE TABLE `Substudies` (
       `id` VARCHAR(60) NOT NULL,
@@ -185,7 +185,7 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
       `createdOn` bigint(20) NOT NULL,
       `modifiedOn` bigint(20) NOT NULL,
       PRIMARY KEY (`id`, `studyId`)
-    ), CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+    ) CHARACTER SET utf8 COLLATE utf8_unicode_ci;
 
     CREATE TABLE `AccountsSubstudies` (
       `studyId` VARCHAR(60) NOT NULL,
