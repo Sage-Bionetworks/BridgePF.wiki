@@ -188,12 +188,14 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
     ) CHARACTER SET utf8 COLLATE utf8_unicode_ci;
 
     CREATE TABLE `AccountsSubstudies` (
-      `studyId` VARCHAR(60) NOT NULL,
-      `substudyId` VARCHAR(60) NOT NULL,
-      `accountId`  VARCHAR(255) NOT NULL,
-      `externalId` VARCHAR(255) NULL,
+      `studyId` varchar(60) NOT NULL,
+      `substudyId` varchar(60) NOT NULL,
+      `accountId` varchar(255) NOT NULL,
+      `externalId` varchar(255) DEFAULT NULL,
       PRIMARY KEY (`studyId`,`substudyId`,`accountId`),
-      CONSTRAINT `fk_substudy` FOREIGN KEY (`substudyId`,`studyId`) REFERENCES `Substudies` (`id`,`studyId`),
+      KEY `fk_substudy` (`substudyId`,`studyId`),
+      KEY `fk_account` (`accountId`),
+      CONSTRAINT `fk_substudy` FOREIGN KEY (`substudyId`, `studyId`) REFERENCES `Substudies` (`id`, `studyId`),
       CONSTRAINT `fk_account` FOREIGN KEY (`accountId`) REFERENCES `Accounts` (`id`)
     ) DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
 
