@@ -199,6 +199,17 @@ To use MySQL auth locally, you'll need to create the following tables in your DB
       CONSTRAINT `fk_account` FOREIGN KEY (`accountId`) REFERENCES `Accounts` (`id`)
     ) DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
 
+    CREATE TABLE `AccountSecrets` (
+      `accountId` VARCHAR(255) NOT NULL,
+      `hash` VARCHAR(255) NOT NULL,
+      `type` ENUM('REAUTH') DEFAULT 'REAUTH',
+      `algorithm` ENUM('STORMPATH_HMAC_SHA_256', 'BCRYPT', 'PBKDF2_HMAC_SHA_256') NOT NULL,
+      `createdOn` BIGINT NOT NULL,
+      PRIMARY KEY (`accountId`,`hash`),
+      CONSTRAINT `fk_account_secrets` FOREIGN KEY (`accountId`) REFERENCES `Accounts` (`id`) ON DELETE CASCADE,  
+      INDEX `secrets_idx` (`accountId`, `type`)
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+
 ### Running BridgePF
 
 Go to your BridgePF directory and run "activator compile" to make sure everything is set up properly. To run unit tests, "activator test" (this will take 20-30 min).
